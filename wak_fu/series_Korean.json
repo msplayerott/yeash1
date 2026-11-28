@@ -7,7 +7,7 @@
       "Romance"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 118607,
+    "imdbVotes": 118461,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370629/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -261,7 +261,7 @@
       "Mystery"
     ],
     "imdbRating": 7.2,
-    "imdbVotes": 110464,
+    "imdbVotes": 111434,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370700/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -403,7 +403,7 @@
       "Romance"
     ],
     "imdbRating": 8.1,
-    "imdbVotes": 123921,
+    "imdbVotes": 124406,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370819/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -657,7 +657,7 @@
       "Romance"
     ],
     "imdbRating": 8.7,
-    "imdbVotes": 134409,
+    "imdbVotes": 133641,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/471409/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -862,6 +862,20 @@
             "posterUrl": "https://play.roarzone.net/emby/Items/479069/Images/Primary?api_key=731adf358dc1482ca23610b3511a83ad",
             "streamUrl": "https://play.roarzone.net/emby/Videos/479069/stream?static=true&api_key=731adf358dc1482ca23610b3511a83ad",
             "view": 0
+          },
+          {
+            "downStatus": "off",
+            "downUrl": "https://play.roarzone.net/emby/Videos/481211/stream?static=true&api_key=731adf358dc1482ca23610b3511a83ad",
+            "duration": "78m",
+            "episode_title": "E15 ∙ Episode 15",
+            "headers": {
+              "Referer": "https://play.roarzone.info/",
+              "Origin": "",
+              "User-Agent": ""
+            },
+            "posterUrl": "https://play.roarzone.net/emby/Items/481211/Images/Primary?api_key=731adf358dc1482ca23610b3511a83ad",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/481211/stream?static=true&api_key=731adf358dc1482ca23610b3511a83ad",
+            "view": 0
           }
         ],
         "season_title": "season 1"
@@ -884,7 +898,7 @@
       "Mystery"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 119557,
+    "imdbVotes": 119737,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370742/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -1080,7 +1094,7 @@
       "Reality"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 122469,
+    "imdbVotes": 122514,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370647/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -1333,7 +1347,7 @@
       "Romance"
     ],
     "imdbRating": 8.2,
-    "imdbVotes": 125446,
+    "imdbVotes": 126299,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370590/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -1733,7 +1747,7 @@
       "Action"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 117768,
+    "imdbVotes": 116568,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/475204/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -1904,7 +1918,7 @@
       "Mystery"
     ],
     "imdbRating": 6.7,
-    "imdbVotes": 103769,
+    "imdbVotes": 102571,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370776/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -2022,7 +2036,7 @@
       "History"
     ],
     "imdbRating": 8.7,
-    "imdbVotes": 134383,
+    "imdbVotes": 133692,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370627/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -2478,7 +2492,7 @@
       "Podcast"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 120348,
+    "imdbVotes": 120309,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370699/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -2731,7 +2745,7 @@
       "Travel"
     ],
     "imdbRating": 4.6,
-    "imdbVotes": 71823,
+    "imdbVotes": 70966,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370697/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -2931,7 +2945,7 @@
       "Thriller"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 116998,
+    "imdbVotes": 116577,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370695/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -3128,7 +3142,7 @@
       "News"
     ],
     "imdbRating": 6.5,
-    "imdbVotes": 100879,
+    "imdbVotes": 99567,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370897/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -3271,7 +3285,7 @@
       "Romance"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 118926,
+    "imdbVotes": 118343,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370855/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -3749,7 +3763,7 @@
       "Romance"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 119076,
+    "imdbVotes": 119034,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370836/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -4032,7 +4046,7 @@
       "Mystery"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112381,
+    "imdbVotes": 112610,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370737/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -4174,7 +4188,7 @@
       "Mystery"
     ],
     "imdbRating": 8.3,
-    "imdbVotes": 127033,
+    "imdbVotes": 128204,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370891/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -4315,7 +4329,7 @@
       "Podcast"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 119246,
+    "imdbVotes": 117976,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370712/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -4470,7 +4484,7 @@
       "Action"
     ],
     "imdbRating": 7.0,
-    "imdbVotes": 107688,
+    "imdbVotes": 108191,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370777/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -4723,7 +4737,7 @@
       "Romance"
     ],
     "imdbRating": 8.2,
-    "imdbVotes": 125917,
+    "imdbVotes": 126047,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370732/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -4978,7 +4992,7 @@
       "Romance"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 111966,
+    "imdbVotes": 112355,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370685/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -5286,7 +5300,7 @@
       "Indie"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 115861,
+    "imdbVotes": 115024,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370766/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -5542,7 +5556,7 @@
       "Romance"
     ],
     "imdbRating": 7.4,
-    "imdbVotes": 113681,
+    "imdbVotes": 113378,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370733/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -5797,7 +5811,7 @@
       "Mystery"
     ],
     "imdbRating": 6.4,
-    "imdbVotes": 99175,
+    "imdbVotes": 98723,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370678/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -5909,7 +5923,7 @@
       "Drama"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 119488,
+    "imdbVotes": 120116,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370734/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -6109,7 +6123,7 @@
       "Mystery"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 120095,
+    "imdbVotes": 120263,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370596/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -6623,7 +6637,7 @@
       "Mystery"
     ],
     "imdbRating": 6.4,
-    "imdbVotes": 98338,
+    "imdbVotes": 99241,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370757/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -6738,7 +6752,7 @@
       "Mystery"
     ],
     "imdbRating": 7.9,
-    "imdbVotes": 121507,
+    "imdbVotes": 121656,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370826/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -6992,7 +7006,7 @@
       "History"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112762,
+    "imdbVotes": 112703,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370609/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -7246,7 +7260,7 @@
       "Drama"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 109733,
+    "imdbVotes": 109081,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370616/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -7417,7 +7431,7 @@
       "Thriller"
     ],
     "imdbRating": 8.1,
-    "imdbVotes": 125078,
+    "imdbVotes": 124851,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370799/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -7663,7 +7677,7 @@
       "Mystery"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 113026,
+    "imdbVotes": 112279,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370716/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -7832,7 +7846,7 @@
       "Mystery"
     ],
     "imdbRating": 10.0,
-    "imdbVotes": 153663,
+    "imdbVotes": 153828,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/477700/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -7972,7 +7986,7 @@
       "Reality"
     ],
     "imdbRating": 9.2,
-    "imdbVotes": 141147,
+    "imdbVotes": 141082,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370750/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -8224,7 +8238,7 @@
       "Romance"
     ],
     "imdbRating": 7.2,
-    "imdbVotes": 111346,
+    "imdbVotes": 111374,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370859/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -8629,7 +8643,7 @@
       "Romance"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 123643,
+    "imdbVotes": 123860,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370861/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -8828,7 +8842,7 @@
       "Romance"
     ],
     "imdbRating": 8.4,
-    "imdbVotes": 128578,
+    "imdbVotes": 129374,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370894/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -8998,7 +9012,7 @@
       "Romance"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 120148,
+    "imdbVotes": 120626,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370782/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -9379,7 +9393,7 @@
       "Mystery"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 117404,
+    "imdbVotes": 117467,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370692/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -9633,7 +9647,7 @@
       "Romance"
     ],
     "imdbRating": 4.9,
-    "imdbVotes": 75806,
+    "imdbVotes": 76254,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370806/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -9886,7 +9900,7 @@
       "Romance"
     ],
     "imdbRating": 8.1,
-    "imdbVotes": 125164,
+    "imdbVotes": 123908,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370816/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -10083,7 +10097,7 @@
       "Mystery"
     ],
     "imdbRating": 7.4,
-    "imdbVotes": 113607,
+    "imdbVotes": 113532,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370824/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -10364,7 +10378,7 @@
       "Romance"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 118745,
+    "imdbVotes": 118749,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370586/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -10619,7 +10633,7 @@
       "Romance"
     ],
     "imdbRating": 8.4,
-    "imdbVotes": 129263,
+    "imdbVotes": 129635,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370754/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -10818,7 +10832,7 @@
       "Action"
     ],
     "imdbRating": 6.5,
-    "imdbVotes": 99574,
+    "imdbVotes": 100866,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370722/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -10960,7 +10974,7 @@
       "Musical"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 119837,
+    "imdbVotes": 119744,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370872/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -11160,7 +11174,7 @@
       "Mystery"
     ],
     "imdbRating": 7.4,
-    "imdbVotes": 114399,
+    "imdbVotes": 114167,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370676/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -11412,7 +11426,7 @@
       "Reality"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 117686,
+    "imdbVotes": 117281,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370840/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -11665,7 +11679,7 @@
       "Documentary"
     ],
     "imdbRating": 3.5,
-    "imdbVotes": 54909,
+    "imdbVotes": 54785,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370705/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -11863,7 +11877,7 @@
       "Mystery"
     ],
     "imdbRating": 7.0,
-    "imdbVotes": 107976,
+    "imdbVotes": 107315,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370801/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -12117,7 +12131,7 @@
       "Romance"
     ],
     "imdbRating": 7.4,
-    "imdbVotes": 113407,
+    "imdbVotes": 113936,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370672/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -12316,7 +12330,7 @@
       "Mystery"
     ],
     "imdbRating": 5.1,
-    "imdbVotes": 78849,
+    "imdbVotes": 79387,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370834/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -12485,7 +12499,7 @@
       "Comedy"
     ],
     "imdbRating": 4.6,
-    "imdbVotes": 70586,
+    "imdbVotes": 70965,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370884/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -12991,7 +13005,7 @@
       "Mystery"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 118866,
+    "imdbVotes": 117899,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370589/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -13245,7 +13259,7 @@
       "Action"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 117803,
+    "imdbVotes": 118169,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370828/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -13445,7 +13459,7 @@
       "Romance"
     ],
     "imdbRating": 8.7,
-    "imdbVotes": 134237,
+    "imdbVotes": 133933,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370591/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -13713,7 +13727,7 @@
       "Action"
     ],
     "imdbRating": 8.2,
-    "imdbVotes": 126121,
+    "imdbVotes": 126917,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370775/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -13914,7 +13928,7 @@
       "Drama"
     ],
     "imdbRating": 8.1,
-    "imdbVotes": 124585,
+    "imdbVotes": 124390,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370832/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -14112,7 +14126,7 @@
       "Romance"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 122504,
+    "imdbVotes": 122965,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370847/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -14369,7 +14383,7 @@
       "Mystery"
     ],
     "imdbRating": 6.2,
-    "imdbVotes": 95346,
+    "imdbVotes": 95101,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370848/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -14568,7 +14582,7 @@
       "Mystery"
     ],
     "imdbRating": 8.7,
-    "imdbVotes": 134103,
+    "imdbVotes": 134385,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/467788/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -14710,7 +14724,7 @@
       "Mystery"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112197,
+    "imdbVotes": 112252,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370882/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -14893,7 +14907,7 @@
       "Suspense"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 109113,
+    "imdbVotes": 109764,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370900/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -15148,7 +15162,7 @@
       "War"
     ],
     "imdbRating": 8.2,
-    "imdbVotes": 126195,
+    "imdbVotes": 125860,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370791/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -15402,7 +15416,7 @@
       "Romance"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 116586,
+    "imdbVotes": 117211,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370656/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -15655,7 +15669,7 @@
       "Game Show"
     ],
     "imdbRating": 8.3,
-    "imdbVotes": 128367,
+    "imdbVotes": 127435,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370605/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -16027,7 +16041,7 @@
       "Anime"
     ],
     "imdbRating": 6.8,
-    "imdbVotes": 104473,
+    "imdbVotes": 105215,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370901/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -16281,7 +16295,7 @@
       "Romance"
     ],
     "imdbRating": 6.8,
-    "imdbVotes": 105029,
+    "imdbVotes": 104273,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370711/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -16481,7 +16495,7 @@
       "Mystery"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 110079,
+    "imdbVotes": 108777,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370740/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -16960,7 +16974,7 @@
       "Mystery"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 123468,
+    "imdbVotes": 123135,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370893/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -17214,7 +17228,7 @@
       "Thriller"
     ],
     "imdbRating": 7.2,
-    "imdbVotes": 111215,
+    "imdbVotes": 110976,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370724/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -17470,7 +17484,7 @@
       "Mystery"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 115260,
+    "imdbVotes": 115777,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370795/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -17725,7 +17739,7 @@
       "Romance"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 114961,
+    "imdbVotes": 114819,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370868/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -18037,7 +18051,7 @@
       "Mystery"
     ],
     "imdbRating": 8.6,
-    "imdbVotes": 132849,
+    "imdbVotes": 132174,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/476233/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -18235,7 +18249,7 @@
       "Romance"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 119339,
+    "imdbVotes": 119701,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370612/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -18488,7 +18502,7 @@
       "Romance"
     ],
     "imdbRating": 8.4,
-    "imdbVotes": 128791,
+    "imdbVotes": 129080,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370778/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -19269,7 +19283,7 @@
       "Romance"
     ],
     "imdbRating": 6.8,
-    "imdbVotes": 105003,
+    "imdbVotes": 104662,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370649/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -19439,7 +19453,7 @@
       "Romance"
     ],
     "imdbRating": 7.4,
-    "imdbVotes": 113429,
+    "imdbVotes": 113707,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370853/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -19666,7 +19680,7 @@
       "Romance"
     ],
     "imdbRating": 7.4,
-    "imdbVotes": 114231,
+    "imdbVotes": 113915,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370738/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -19992,7 +20006,7 @@
       "History"
     ],
     "imdbRating": 8.4,
-    "imdbVotes": 129088,
+    "imdbVotes": 129784,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370674/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -20736,7 +20750,7 @@
       "Romance"
     ],
     "imdbRating": 6.3,
-    "imdbVotes": 97089,
+    "imdbVotes": 96625,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370765/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -20991,7 +21005,7 @@
       "Mystery"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 117993,
+    "imdbVotes": 117831,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370620/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -21244,7 +21258,7 @@
       "Crime"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 114840,
+    "imdbVotes": 115727,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370881/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -21413,7 +21427,7 @@
       "Romance"
     ],
     "imdbRating": 8.5,
-    "imdbVotes": 130982,
+    "imdbVotes": 130052,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370846/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -21665,7 +21679,7 @@
       "Family"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 117992,
+    "imdbVotes": 118031,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370787/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -21806,7 +21820,7 @@
       "Romance"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 117444,
+    "imdbVotes": 116788,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370673/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -22059,7 +22073,7 @@
       "Thriller"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 123850,
+    "imdbVotes": 122884,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370851/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -22171,7 +22185,7 @@
       "Documentary"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112477,
+    "imdbVotes": 113004,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370608/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -22425,7 +22439,7 @@
       "Romance"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 120823,
+    "imdbVotes": 120249,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370719/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -22735,7 +22749,7 @@
       "Action"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 123759,
+    "imdbVotes": 123518,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370696/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -23219,7 +23233,7 @@
       "Romance"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 122973,
+    "imdbVotes": 122910,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370759/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -23473,7 +23487,7 @@
       "Romance"
     ],
     "imdbRating": 7.0,
-    "imdbVotes": 107178,
+    "imdbVotes": 107417,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/466317/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -23559,7 +23573,7 @@
       "Mystery"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112146,
+    "imdbVotes": 112698,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370622/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -23813,7 +23827,7 @@
       "Action"
     ],
     "imdbRating": 8.2,
-    "imdbVotes": 126378,
+    "imdbVotes": 125564,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370880/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -24184,7 +24198,7 @@
       "Romance"
     ],
     "imdbRating": 7.2,
-    "imdbVotes": 111661,
+    "imdbVotes": 111675,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370668/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -24440,7 +24454,7 @@
       "Mystery"
     ],
     "imdbRating": 8.5,
-    "imdbVotes": 130642,
+    "imdbVotes": 131292,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370717/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -24694,7 +24708,7 @@
       "Romance"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 109058,
+    "imdbVotes": 110057,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370718/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -24947,7 +24961,7 @@
       "Crime"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 115826,
+    "imdbVotes": 114773,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/473451/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -25177,7 +25191,7 @@
       "Mystery"
     ],
     "imdbRating": 7.0,
-    "imdbVotes": 108443,
+    "imdbVotes": 108628,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370628/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -25654,7 +25668,7 @@
       "Crime"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 109219,
+    "imdbVotes": 109702,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370632/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -25794,7 +25808,7 @@
       "Comedy"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 119429,
+    "imdbVotes": 120028,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370726/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -25993,7 +26007,7 @@
       "Romance"
     ],
     "imdbRating": 6.6,
-    "imdbVotes": 101428,
+    "imdbVotes": 102170,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370842/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -26206,7 +26220,7 @@
       "Romance"
     ],
     "imdbRating": 7.9,
-    "imdbVotes": 121246,
+    "imdbVotes": 121081,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370583/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -26459,7 +26473,7 @@
       "Suspense"
     ],
     "imdbRating": 8.2,
-    "imdbVotes": 125633,
+    "imdbVotes": 125907,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370831/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -26715,7 +26729,7 @@
       "Romance"
     ],
     "imdbRating": 8.1,
-    "imdbVotes": 125022,
+    "imdbVotes": 124456,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370811/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -26913,7 +26927,7 @@
       "Romance"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 118708,
+    "imdbVotes": 118482,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370877/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -27168,7 +27182,7 @@
       "Romance"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 115702,
+    "imdbVotes": 115808,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370762/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -27423,7 +27437,7 @@
       "Sport"
     ],
     "imdbRating": 7.4,
-    "imdbVotes": 113544,
+    "imdbVotes": 113657,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370630/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -27678,7 +27692,7 @@
       "Thriller"
     ],
     "imdbRating": 4.4,
-    "imdbVotes": 67637,
+    "imdbVotes": 68602,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370703/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -27876,7 +27890,7 @@
       "Comedy"
     ],
     "imdbRating": 8.5,
-    "imdbVotes": 130742,
+    "imdbVotes": 130074,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370761/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -28173,7 +28187,7 @@
       "History"
     ],
     "imdbRating": 7.4,
-    "imdbVotes": 113354,
+    "imdbVotes": 114510,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370633/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -28448,7 +28462,7 @@
       "Romance"
     ],
     "imdbRating": 7.4,
-    "imdbVotes": 113395,
+    "imdbVotes": 113275,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370866/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -28644,7 +28658,7 @@
       "Drama"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 117241,
+    "imdbVotes": 116910,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370875/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -28899,7 +28913,7 @@
       "Romance"
     ],
     "imdbRating": 7.4,
-    "imdbVotes": 113784,
+    "imdbVotes": 113910,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370907/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -29098,7 +29112,7 @@
       "Romance"
     ],
     "imdbRating": 6.4,
-    "imdbVotes": 99103,
+    "imdbVotes": 98636,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370658/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -29296,7 +29310,7 @@
       "Romance"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 115852,
+    "imdbVotes": 115064,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370694/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -29609,7 +29623,7 @@
       "Mystery"
     ],
     "imdbRating": 6.6,
-    "imdbVotes": 102363,
+    "imdbVotes": 101710,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370864/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -29811,7 +29825,7 @@
       "Drama"
     ],
     "imdbRating": 6.9,
-    "imdbVotes": 106758,
+    "imdbVotes": 105849,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370869/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -30178,7 +30192,7 @@
       "Mystery"
     ],
     "imdbRating": 6.1,
-    "imdbVotes": 94154,
+    "imdbVotes": 93636,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370764/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -30306,7 +30320,7 @@
       "Thriller"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 120694,
+    "imdbVotes": 120042,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370804/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -30447,7 +30461,7 @@
       "Romance"
     ],
     "imdbRating": 8.3,
-    "imdbVotes": 127454,
+    "imdbVotes": 127105,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370584/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -30699,7 +30713,7 @@
       "Talk Show"
     ],
     "imdbRating": 8.7,
-    "imdbVotes": 133951,
+    "imdbVotes": 133110,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370751/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -31071,7 +31085,7 @@
       "History"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 122942,
+    "imdbVotes": 123322,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370800/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -31381,7 +31395,7 @@
       "Romance"
     ],
     "imdbRating": 7.0,
-    "imdbVotes": 107534,
+    "imdbVotes": 108082,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370874/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -31692,7 +31706,7 @@
       "Thriller"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112215,
+    "imdbVotes": 112371,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370704/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -31833,7 +31847,7 @@
       "Drama"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 122921,
+    "imdbVotes": 123816,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370682/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -32089,7 +32103,7 @@
       "Thriller"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 123800,
+    "imdbVotes": 123836,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370812/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -32231,7 +32245,7 @@
       "Mystery"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 123844,
+    "imdbVotes": 123445,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370862/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -32513,7 +32527,7 @@
       "Romance"
     ],
     "imdbRating": 8.5,
-    "imdbVotes": 131404,
+    "imdbVotes": 131181,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370636/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -32767,7 +32781,7 @@
       "Romance"
     ],
     "imdbRating": 8.1,
-    "imdbVotes": 124454,
+    "imdbVotes": 124005,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370707/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -33021,7 +33035,7 @@
       "Romance"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 118909,
+    "imdbVotes": 118316,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370748/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -33386,7 +33400,7 @@
       "Romance"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 115146,
+    "imdbVotes": 116028,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370784/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -33639,7 +33653,7 @@
       "Romance"
     ],
     "imdbRating": 8.2,
-    "imdbVotes": 126015,
+    "imdbVotes": 125552,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370611/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -33892,7 +33906,7 @@
       "Crime"
     ],
     "imdbRating": 7.9,
-    "imdbVotes": 121491,
+    "imdbVotes": 121047,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370604/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -34063,7 +34077,7 @@
       "Romance"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 118362,
+    "imdbVotes": 118331,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370580/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -34318,7 +34332,7 @@
       "Mystery"
     ],
     "imdbRating": 7.9,
-    "imdbVotes": 121428,
+    "imdbVotes": 121504,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370631/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -34570,7 +34584,7 @@
       "Comedy"
     ],
     "imdbRating": 4.0,
-    "imdbVotes": 62408,
+    "imdbVotes": 62832,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370708/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -34683,7 +34697,7 @@
       "Action"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 116726,
+    "imdbVotes": 116838,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370701/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -34881,7 +34895,7 @@
       "Romance"
     ],
     "imdbRating": 8.3,
-    "imdbVotes": 126993,
+    "imdbVotes": 127929,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370625/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -35194,7 +35208,7 @@
       "Mystery"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 109990,
+    "imdbVotes": 109462,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370783/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -35338,7 +35352,7 @@
       "Mystery"
     ],
     "imdbRating": 7.9,
-    "imdbVotes": 122154,
+    "imdbVotes": 120857,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370904/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -35535,7 +35549,7 @@
       "Romance"
     ],
     "imdbRating": 5.9,
-    "imdbVotes": 91230,
+    "imdbVotes": 91389,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370863/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -35790,7 +35804,7 @@
       "Mystery"
     ],
     "imdbRating": 8.1,
-    "imdbVotes": 124901,
+    "imdbVotes": 124714,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370665/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -36044,7 +36058,7 @@
       "History"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 123044,
+    "imdbVotes": 123111,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370728/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -36352,7 +36366,7 @@
       "Documentary"
     ],
     "imdbRating": 8.7,
-    "imdbVotes": 133806,
+    "imdbVotes": 134394,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/464210/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -36559,7 +36573,7 @@
       "Action"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112401,
+    "imdbVotes": 113143,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370744/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -36781,7 +36795,7 @@
       "History"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 116756,
+    "imdbVotes": 117710,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370640/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -36898,7 +36912,7 @@
       "Romance"
     ],
     "imdbRating": 6.4,
-    "imdbVotes": 98740,
+    "imdbVotes": 98142,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370849/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -37095,7 +37109,7 @@
       "Romance"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 108813,
+    "imdbVotes": 108885,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370687/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -37852,7 +37866,7 @@
       "Romance"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112260,
+    "imdbVotes": 112884,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370654/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -38106,7 +38120,7 @@
       "Thriller"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 116450,
+    "imdbVotes": 117661,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370607/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -38360,7 +38374,7 @@
       "Romance"
     ],
     "imdbRating": 8.1,
-    "imdbVotes": 124327,
+    "imdbVotes": 125183,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370688/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -38670,7 +38684,7 @@
       "Suspense"
     ],
     "imdbRating": 7.2,
-    "imdbVotes": 110448,
+    "imdbVotes": 111255,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370843/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -39370,7 +39384,7 @@
       "Reality"
     ],
     "imdbRating": 6.3,
-    "imdbVotes": 96723,
+    "imdbVotes": 97257,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370774/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -39624,7 +39638,7 @@
       "Romance"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 120565,
+    "imdbVotes": 119723,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370600/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -39821,7 +39835,7 @@
       "Drama"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 119863,
+    "imdbVotes": 119749,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370735/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -39965,7 +39979,7 @@
       "Mystery"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 111976,
+    "imdbVotes": 112707,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370756/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -40218,7 +40232,7 @@
       "Mystery"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 118945,
+    "imdbVotes": 119077,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370817/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -40415,7 +40429,7 @@
       "Comedy"
     ],
     "imdbRating": 6.3,
-    "imdbVotes": 97065,
+    "imdbVotes": 97930,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370845/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -40599,7 +40613,7 @@
       "Romance"
     ],
     "imdbRating": 6.5,
-    "imdbVotes": 100046,
+    "imdbVotes": 99815,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370721/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -40832,7 +40846,7 @@
       "Anime"
     ],
     "imdbRating": 6.3,
-    "imdbVotes": 97803,
+    "imdbVotes": 97749,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370887/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -41085,7 +41099,7 @@
       "Romance"
     ],
     "imdbRating": 6.9,
-    "imdbVotes": 105838,
+    "imdbVotes": 105757,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370745/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -41408,7 +41422,7 @@
       "Reality"
     ],
     "imdbRating": 6.2,
-    "imdbVotes": 95401,
+    "imdbVotes": 94994,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370838/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -41577,7 +41591,7 @@
       "Romance"
     ],
     "imdbRating": 6.5,
-    "imdbVotes": 100087,
+    "imdbVotes": 100173,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/466283/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -41663,7 +41677,7 @@
       "Romance"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 119425,
+    "imdbVotes": 120074,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370825/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -41833,7 +41847,7 @@
       "Romance"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 109593,
+    "imdbVotes": 109630,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370747/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -42088,7 +42102,7 @@
       "Romance"
     ],
     "imdbRating": 6.3,
-    "imdbVotes": 97617,
+    "imdbVotes": 97627,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370903/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -42342,7 +42356,7 @@
       "Romance"
     ],
     "imdbRating": 8.5,
-    "imdbVotes": 130587,
+    "imdbVotes": 130053,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370883/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -42595,7 +42609,7 @@
       "Romance"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 115341,
+    "imdbVotes": 114983,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370669/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -42862,7 +42876,7 @@
       "Romance"
     ],
     "imdbRating": 7.0,
-    "imdbVotes": 108615,
+    "imdbVotes": 107463,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370731/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -43115,7 +43129,7 @@
       "Romance"
     ],
     "imdbRating": 6.6,
-    "imdbVotes": 102337,
+    "imdbVotes": 101327,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370714/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -43369,7 +43383,7 @@
       "Thriller"
     ],
     "imdbRating": 8.2,
-    "imdbVotes": 126915,
+    "imdbVotes": 126759,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370814/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -43482,7 +43496,7 @@
       "Romance"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 122573,
+    "imdbVotes": 122926,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/466010/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -43653,7 +43667,7 @@
       "Thriller"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 118818,
+    "imdbVotes": 118624,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370803/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -43851,7 +43865,7 @@
       "Romance"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 114947,
+    "imdbVotes": 115348,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370603/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -44109,7 +44123,7 @@
       "Romance"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 114920,
+    "imdbVotes": 116115,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370870/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -44307,7 +44321,7 @@
       "Romance"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 119874,
+    "imdbVotes": 120006,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370606/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -44562,7 +44576,7 @@
       "Thriller"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112794,
+    "imdbVotes": 111730,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370865/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -44691,7 +44705,7 @@
       "Romance"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 122719,
+    "imdbVotes": 122494,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370769/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -45056,7 +45070,7 @@
       "Romance"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112043,
+    "imdbVotes": 112770,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370899/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -45310,7 +45324,7 @@
       "Romance"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 115014,
+    "imdbVotes": 115491,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370844/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -45482,7 +45496,7 @@
       "Mystery"
     ],
     "imdbRating": 6.8,
-    "imdbVotes": 104939,
+    "imdbVotes": 105210,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370599/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -45737,7 +45751,7 @@
       "Thriller"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 115502,
+    "imdbVotes": 115733,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370857/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -45864,7 +45878,7 @@
       "Action"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 118320,
+    "imdbVotes": 119210,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370837/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -46062,7 +46076,7 @@
       "Mystery"
     ],
     "imdbRating": 6.9,
-    "imdbVotes": 105852,
+    "imdbVotes": 106444,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370890/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -46315,7 +46329,7 @@
       "Thriller"
     ],
     "imdbRating": 6.6,
-    "imdbVotes": 101773,
+    "imdbVotes": 102326,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370655/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -46484,7 +46498,7 @@
       "Romance"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 116967,
+    "imdbVotes": 117438,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370780/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -46850,7 +46864,7 @@
       "Thriller"
     ],
     "imdbRating": 5.9,
-    "imdbVotes": 90668,
+    "imdbVotes": 91470,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370760/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -47047,7 +47061,7 @@
       "Podcast"
     ],
     "imdbRating": 6.1,
-    "imdbVotes": 94384,
+    "imdbVotes": 93649,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370648/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -47162,7 +47176,7 @@
       "History"
     ],
     "imdbRating": 7.2,
-    "imdbVotes": 110515,
+    "imdbVotes": 110698,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370619/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -47416,7 +47430,7 @@
       "Romance"
     ],
     "imdbRating": 6.6,
-    "imdbVotes": 101275,
+    "imdbVotes": 102005,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370829/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -47668,7 +47682,7 @@
       "Drama"
     ],
     "imdbRating": 8.5,
-    "imdbVotes": 130530,
+    "imdbVotes": 131406,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370802/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -47839,7 +47853,7 @@
       "Mystery"
     ],
     "imdbRating": 8.4,
-    "imdbVotes": 129363,
+    "imdbVotes": 129277,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370637/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -48149,7 +48163,7 @@
       "Romance"
     ],
     "imdbRating": 8.1,
-    "imdbVotes": 124994,
+    "imdbVotes": 123950,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370615/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -48321,7 +48335,7 @@
       "History"
     ],
     "imdbRating": 8.6,
-    "imdbVotes": 132971,
+    "imdbVotes": 132282,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370723/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -48631,7 +48645,7 @@
       "Anime"
     ],
     "imdbRating": 7.9,
-    "imdbVotes": 121352,
+    "imdbVotes": 121994,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370856/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -48995,7 +49009,7 @@
       "Romance"
     ],
     "imdbRating": 8.9,
-    "imdbVotes": 137063,
+    "imdbVotes": 136571,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370670/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -49318,7 +49332,7 @@
       "Talk Show"
     ],
     "imdbRating": 6.4,
-    "imdbVotes": 98057,
+    "imdbVotes": 98646,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370638/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -49571,7 +49585,7 @@
       "Romance"
     ],
     "imdbRating": 7.4,
-    "imdbVotes": 114556,
+    "imdbVotes": 113472,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370813/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -49831,7 +49845,7 @@
       "Romance"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 116736,
+    "imdbVotes": 116621,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370727/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -50085,7 +50099,7 @@
       "Romance"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 117554,
+    "imdbVotes": 116432,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370635/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -50283,7 +50297,7 @@
       "Romance"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 109689,
+    "imdbVotes": 109539,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370659/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -50536,7 +50550,7 @@
       "Romance"
     ],
     "imdbRating": 7.2,
-    "imdbVotes": 110674,
+    "imdbVotes": 111535,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370702/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -50790,7 +50804,7 @@
       "Romance"
     ],
     "imdbRating": 8.1,
-    "imdbVotes": 124299,
+    "imdbVotes": 125064,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370790/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -51115,7 +51129,7 @@
       "Mystery"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 111926,
+    "imdbVotes": 112558,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370588/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -51370,7 +51384,7 @@
       "Romance"
     ],
     "imdbRating": 6.9,
-    "imdbVotes": 106780,
+    "imdbVotes": 106029,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370675/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -51623,7 +51637,7 @@
       "Romance"
     ],
     "imdbRating": 6.9,
-    "imdbVotes": 106524,
+    "imdbVotes": 106960,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370610/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -51877,7 +51891,7 @@
       "Romance"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 116320,
+    "imdbVotes": 116577,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370680/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -52132,7 +52146,7 @@
       "Romance"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 113040,
+    "imdbVotes": 112484,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370749/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -52610,7 +52624,7 @@
       "Romance"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112299,
+    "imdbVotes": 112530,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370746/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -52807,7 +52821,7 @@
       "Musical"
     ],
     "imdbRating": 6.9,
-    "imdbVotes": 106253,
+    "imdbVotes": 105886,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/476213/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -53007,7 +53021,7 @@
       "Thriller"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112339,
+    "imdbVotes": 112507,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370860/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -53123,7 +53137,7 @@
       "Romance"
     ],
     "imdbRating": 6.6,
-    "imdbVotes": 102487,
+    "imdbVotes": 101964,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370715/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -53265,7 +53279,7 @@
       "Romance"
     ],
     "imdbRating": 6.8,
-    "imdbVotes": 105090,
+    "imdbVotes": 105432,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370725/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -53521,7 +53535,7 @@
       "Mystery"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 117238,
+    "imdbVotes": 117619,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370854/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -53705,7 +53719,7 @@
       "Romance"
     ],
     "imdbRating": 5.0,
-    "imdbVotes": 77872,
+    "imdbVotes": 77848,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/480418/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -53749,7 +53763,7 @@
       "Romance"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 114799,
+    "imdbVotes": 114845,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370908/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -53947,7 +53961,7 @@
       "Romance"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 118143,
+    "imdbVotes": 117879,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370710/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -54200,7 +54214,7 @@
       "Romance"
     ],
     "imdbRating": 7.2,
-    "imdbVotes": 110591,
+    "imdbVotes": 110956,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370808/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -54455,7 +54469,7 @@
       "Romance"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112306,
+    "imdbVotes": 112073,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370858/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -54709,7 +54723,7 @@
       "Romance"
     ],
     "imdbRating": 7.2,
-    "imdbVotes": 111178,
+    "imdbVotes": 111036,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370581/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -54961,7 +54975,7 @@
       "Drama"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 122373,
+    "imdbVotes": 123654,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370657/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -55160,7 +55174,7 @@
       "Romance"
     ],
     "imdbRating": 8.1,
-    "imdbVotes": 124093,
+    "imdbVotes": 124295,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370684/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -55413,7 +55427,7 @@
       "History"
     ],
     "imdbRating": 8.4,
-    "imdbVotes": 129514,
+    "imdbVotes": 129542,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370709/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -55673,7 +55687,7 @@
       "Romance"
     ],
     "imdbRating": 7.4,
-    "imdbVotes": 113527,
+    "imdbVotes": 113475,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370876/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -55873,7 +55887,7 @@
       "Action"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 109093,
+    "imdbVotes": 109290,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370755/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -55987,7 +56001,7 @@
       "Mystery"
     ],
     "imdbRating": 8.1,
-    "imdbVotes": 124788,
+    "imdbVotes": 124728,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370785/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -56920,7 +56934,7 @@
       "Mystery"
     ],
     "imdbRating": 7.9,
-    "imdbVotes": 121664,
+    "imdbVotes": 121387,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370585/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -57646,7 +57660,7 @@
       "Mystery"
     ],
     "imdbRating": 8.1,
-    "imdbVotes": 125194,
+    "imdbVotes": 124748,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/479076/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -57788,7 +57802,7 @@
       "Romance"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 109347,
+    "imdbVotes": 109448,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370833/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -58266,7 +58280,7 @@
       "Romance"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112988,
+    "imdbVotes": 112979,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370906/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -58464,7 +58478,7 @@
       "Mystery"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 122669,
+    "imdbVotes": 123783,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370621/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -58773,7 +58787,7 @@
       "Romance"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 109067,
+    "imdbVotes": 109877,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370689/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -59026,7 +59040,7 @@
       "Documentary"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 123764,
+    "imdbVotes": 122792,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370671/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -59140,7 +59154,7 @@
       "Mystery"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 115189,
+    "imdbVotes": 115896,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370624/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -59337,7 +59351,7 @@
       "Romance"
     ],
     "imdbRating": 6.9,
-    "imdbVotes": 106410,
+    "imdbVotes": 106976,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370809/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -59663,7 +59677,7 @@
       "Thriller"
     ],
     "imdbRating": 8.3,
-    "imdbVotes": 128381,
+    "imdbVotes": 127449,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370789/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -59916,7 +59930,7 @@
       "Thriller"
     ],
     "imdbRating": 7.4,
-    "imdbVotes": 114022,
+    "imdbVotes": 114322,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370664/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -60086,7 +60100,7 @@
       "Mystery"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112363,
+    "imdbVotes": 112390,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370770/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -60570,7 +60584,7 @@
       "Romance"
     ],
     "imdbRating": 8.2,
-    "imdbVotes": 125843,
+    "imdbVotes": 125744,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370598/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -60822,7 +60836,7 @@
       "Drama"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 115084,
+    "imdbVotes": 115223,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370662/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -61006,7 +61020,7 @@
       "Romance"
     ],
     "imdbRating": 6.9,
-    "imdbVotes": 105815,
+    "imdbVotes": 106688,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370888/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -61259,7 +61273,7 @@
       "Comedy"
     ],
     "imdbRating": 8.4,
-    "imdbVotes": 129288,
+    "imdbVotes": 129073,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370793/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -61567,7 +61581,7 @@
       "Drama"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 122567,
+    "imdbVotes": 123298,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370661/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -62437,7 +62451,7 @@
       "Romance"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112078,
+    "imdbVotes": 112480,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370752/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -62579,7 +62593,7 @@
       "Romance"
     ],
     "imdbRating": 8.2,
-    "imdbVotes": 125619,
+    "imdbVotes": 125577,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/473245/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -62721,7 +62735,7 @@
       "Comedy"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 123335,
+    "imdbVotes": 122691,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370639/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -62919,7 +62933,7 @@
       "Romance"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 109073,
+    "imdbVotes": 108901,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370902/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -63231,7 +63245,7 @@
       "Mystery"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 117183,
+    "imdbVotes": 116959,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370594/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -63683,7 +63697,7 @@
       "Mystery"
     ],
     "imdbRating": 6.3,
-    "imdbVotes": 96496,
+    "imdbVotes": 96705,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370644/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -63798,7 +63812,7 @@
       "Mystery"
     ],
     "imdbRating": 8.2,
-    "imdbVotes": 125563,
+    "imdbVotes": 125965,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/478973/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -63995,7 +64009,7 @@
       "Romance"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 115482,
+    "imdbVotes": 115554,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370892/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -64248,7 +64262,7 @@
       "Drama"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 109229,
+    "imdbVotes": 109941,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370663/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -64418,7 +64432,7 @@
       "Romance"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112860,
+    "imdbVotes": 111899,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370871/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -64967,7 +64981,7 @@
       "Romance"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 118895,
+    "imdbVotes": 117986,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370691/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -65166,7 +65180,7 @@
       "Mystery"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 108979,
+    "imdbVotes": 109855,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370683/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -65425,7 +65439,7 @@
       "Romance"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 116066,
+    "imdbVotes": 114893,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370595/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -65680,7 +65694,7 @@
       "Mystery"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 122715,
+    "imdbVotes": 122870,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370626/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -65822,7 +65836,7 @@
       "Romance"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 115282,
+    "imdbVotes": 116067,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370873/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -66078,7 +66092,7 @@
       "Mystery"
     ],
     "imdbRating": 6.9,
-    "imdbVotes": 105961,
+    "imdbVotes": 105823,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370867/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -66222,7 +66236,7 @@
       "Mystery"
     ],
     "imdbRating": 7.4,
-    "imdbVotes": 114651,
+    "imdbVotes": 114189,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370753/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -66422,7 +66436,7 @@
       "Mystery"
     ],
     "imdbRating": 7.0,
-    "imdbVotes": 108337,
+    "imdbVotes": 108442,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370660/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -66676,7 +66690,7 @@
       "Mystery"
     ],
     "imdbRating": 8.5,
-    "imdbVotes": 130813,
+    "imdbVotes": 131185,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370779/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -66989,7 +67003,7 @@
       "War"
     ],
     "imdbRating": 8.1,
-    "imdbVotes": 124356,
+    "imdbVotes": 124485,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370821/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -67241,7 +67255,7 @@
       "Comedy"
     ],
     "imdbRating": 6.9,
-    "imdbVotes": 106819,
+    "imdbVotes": 105666,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370693/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -67440,7 +67454,7 @@
       "Mystery"
     ],
     "imdbRating": 7.4,
-    "imdbVotes": 113384,
+    "imdbVotes": 114644,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370645/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -67637,7 +67651,7 @@
       "Comedy"
     ],
     "imdbRating": 8.3,
-    "imdbVotes": 128104,
+    "imdbVotes": 127853,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370879/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -67778,7 +67792,7 @@
       "Romance"
     ],
     "imdbRating": 8.1,
-    "imdbVotes": 125044,
+    "imdbVotes": 125157,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370768/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -68032,7 +68046,7 @@
       "History"
     ],
     "imdbRating": 7.2,
-    "imdbVotes": 111172,
+    "imdbVotes": 110329,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370896/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -68188,7 +68202,7 @@
       "Musical"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 115265,
+    "imdbVotes": 116148,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370878/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -68301,7 +68315,7 @@
       "Romance"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 118231,
+    "imdbVotes": 118588,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370822/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -68478,7 +68492,7 @@
       "Romance"
     ],
     "imdbRating": 6.9,
-    "imdbVotes": 106982,
+    "imdbVotes": 105636,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370593/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -68535,7 +68549,7 @@
       "Romance"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112414,
+    "imdbVotes": 112106,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370618/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -68706,7 +68720,7 @@
       "Mystery"
     ],
     "imdbRating": 7.9,
-    "imdbVotes": 121355,
+    "imdbVotes": 121625,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370720/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -69053,7 +69067,7 @@
       "Sport"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 115333,
+    "imdbVotes": 115949,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370773/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -69530,7 +69544,7 @@
       "Sport"
     ],
     "imdbRating": 8.2,
-    "imdbVotes": 125610,
+    "imdbVotes": 126511,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370646/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -69787,7 +69801,7 @@
       "Romance"
     ],
     "imdbRating": 6.6,
-    "imdbVotes": 102510,
+    "imdbVotes": 102261,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370818/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -70043,7 +70057,7 @@
       "Romance"
     ],
     "imdbRating": 8.1,
-    "imdbVotes": 124321,
+    "imdbVotes": 124365,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370796/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -70297,7 +70311,7 @@
       "Suspense"
     ],
     "imdbRating": 8.2,
-    "imdbVotes": 125440,
+    "imdbVotes": 125732,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/471941/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -70467,7 +70481,7 @@
       "Mystery"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 119564,
+    "imdbVotes": 120192,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370771/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -70665,7 +70679,7 @@
       "Romance"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 109536,
+    "imdbVotes": 109230,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370786/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -70865,7 +70879,7 @@
       "Romance"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 119068,
+    "imdbVotes": 118261,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370713/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -71456,7 +71470,7 @@
       "Romance"
     ],
     "imdbRating": 6.2,
-    "imdbVotes": 96344,
+    "imdbVotes": 94971,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370597/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -71656,7 +71670,7 @@
       "History"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 118371,
+    "imdbVotes": 118975,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370852/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -72138,7 +72152,7 @@
       "Mystery"
     ],
     "imdbRating": 7.9,
-    "imdbVotes": 121372,
+    "imdbVotes": 121035,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370706/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -72577,7 +72591,7 @@
       "Horror"
     ],
     "imdbRating": 5.1,
-    "imdbVotes": 78255,
+    "imdbVotes": 78845,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370653/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -72722,7 +72736,7 @@
       "Action"
     ],
     "imdbRating": 8.4,
-    "imdbVotes": 129938,
+    "imdbVotes": 128852,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370807/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -72895,7 +72909,7 @@
       "War"
     ],
     "imdbRating": 6.8,
-    "imdbVotes": 105228,
+    "imdbVotes": 104155,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370667/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -73051,7 +73065,7 @@
       "Romance"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 119624,
+    "imdbVotes": 120523,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370827/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -73306,7 +73320,7 @@
       "Mystery"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 123348,
+    "imdbVotes": 123013,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370617/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -73504,7 +73518,7 @@
       "Romance"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 119535,
+    "imdbVotes": 120021,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370679/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -73701,7 +73715,7 @@
       "Romance"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 109922,
+    "imdbVotes": 109702,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370788/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -73955,7 +73969,7 @@
       "Romance"
     ],
     "imdbRating": 7.4,
-    "imdbVotes": 113399,
+    "imdbVotes": 114647,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370763/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -74208,7 +74222,7 @@
       "Romance"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 117046,
+    "imdbVotes": 117141,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370614/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -74461,7 +74475,7 @@
       "Comedy"
     ],
     "imdbRating": 8.4,
-    "imdbVotes": 128478,
+    "imdbVotes": 128583,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370681/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -74603,7 +74617,7 @@
       "Romance"
     ],
     "imdbRating": 7.9,
-    "imdbVotes": 121920,
+    "imdbVotes": 121258,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370794/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -74857,7 +74871,7 @@
       "Mystery"
     ],
     "imdbRating": 7.0,
-    "imdbVotes": 107249,
+    "imdbVotes": 108172,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370642/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -74999,7 +75013,7 @@
       "Romance"
     ],
     "imdbRating": 8.6,
-    "imdbVotes": 132664,
+    "imdbVotes": 132409,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370885/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -75255,7 +75269,7 @@
       "Musical"
     ],
     "imdbRating": 8.8,
-    "imdbVotes": 135144,
+    "imdbVotes": 135635,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370815/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -75512,7 +75526,7 @@
       "Mystery"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 109271,
+    "imdbVotes": 109865,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370602/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -75766,7 +75780,7 @@
       "Suspense"
     ],
     "imdbRating": 6.7,
-    "imdbVotes": 102595,
+    "imdbVotes": 102927,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370758/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -75851,7 +75865,7 @@
       "History"
     ],
     "imdbRating": 6.8,
-    "imdbVotes": 104723,
+    "imdbVotes": 105419,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370651/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -76104,7 +76118,7 @@
       "Romance"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 120217,
+    "imdbVotes": 119740,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370730/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -76413,7 +76427,7 @@
       "Romance"
     ],
     "imdbRating": 6.7,
-    "imdbVotes": 103805,
+    "imdbVotes": 102917,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370810/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -76667,7 +76681,7 @@
       "History"
     ],
     "imdbRating": 8.4,
-    "imdbVotes": 129089,
+    "imdbVotes": 129842,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370905/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -76923,7 +76937,7 @@
       "Mystery"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 118734,
+    "imdbVotes": 118164,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370792/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -77120,7 +77134,7 @@
       "Crime"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 119712,
+    "imdbVotes": 120110,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370698/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -77374,7 +77388,7 @@
       "Mystery"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 112535,
+    "imdbVotes": 112289,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370889/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -77573,7 +77587,7 @@
       "Thriller"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 116180,
+    "imdbVotes": 114987,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370805/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -77827,7 +77841,7 @@
       "Thriller"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 118274,
+    "imdbVotes": 118859,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370830/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -77970,7 +77984,7 @@
       "Thriller"
     ],
     "imdbRating": 8.4,
-    "imdbVotes": 129544,
+    "imdbVotes": 129881,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370729/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -78281,7 +78295,7 @@
       "War"
     ],
     "imdbRating": 7.2,
-    "imdbVotes": 110634,
+    "imdbVotes": 111585,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370739/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -78449,7 +78463,7 @@
       "Documentary"
     ],
     "imdbRating": 8.4,
-    "imdbVotes": 129892,
+    "imdbVotes": 129428,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370781/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -78930,7 +78944,7 @@
       "Drama"
     ],
     "imdbRating": 8.5,
-    "imdbVotes": 130804,
+    "imdbVotes": 130937,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370643/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -79127,7 +79141,7 @@
       "Action"
     ],
     "imdbRating": 8.4,
-    "imdbVotes": 129816,
+    "imdbVotes": 128476,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370839/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -79385,7 +79399,7 @@
       "Romance"
     ],
     "imdbRating": 6.9,
-    "imdbVotes": 106464,
+    "imdbVotes": 107019,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370623/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -79585,7 +79599,7 @@
       "Romance"
     ],
     "imdbRating": 8.3,
-    "imdbVotes": 128088,
+    "imdbVotes": 127961,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370601/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -79841,7 +79855,7 @@
       "Mystery"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 111973,
+    "imdbVotes": 112674,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370652/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -80317,7 +80331,7 @@
       "Comedy"
     ],
     "imdbRating": 6.8,
-    "imdbVotes": 104804,
+    "imdbVotes": 104916,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370592/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -80486,7 +80500,7 @@
       "Home and Garden"
     ],
     "imdbRating": 7.0,
-    "imdbVotes": 107774,
+    "imdbVotes": 107584,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370886/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -80851,7 +80865,7 @@
       "Romance"
     ],
     "imdbRating": 8.2,
-    "imdbVotes": 125813,
+    "imdbVotes": 126520,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370736/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -81531,7 +81545,7 @@
       "Mystery"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 122652,
+    "imdbVotes": 123232,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370835/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -81786,7 +81800,7 @@
       "Romance"
     ],
     "imdbRating": 9.0,
-    "imdbVotes": 138735,
+    "imdbVotes": 138084,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370650/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -82041,7 +82055,7 @@
       "Romance"
     ],
     "imdbRating": 6.4,
-    "imdbVotes": 98497,
+    "imdbVotes": 98861,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370582/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -82294,7 +82308,7 @@
       "Romance"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 119199,
+    "imdbVotes": 118980,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370587/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -82547,7 +82561,7 @@
       "Romance"
     ],
     "imdbRating": 7.1,
-    "imdbVotes": 109832,
+    "imdbVotes": 108792,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370772/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -82801,7 +82815,7 @@
       "Mystery"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 111749,
+    "imdbVotes": 113092,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370767/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -82999,7 +83013,7 @@
       "Mystery"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 117726,
+    "imdbVotes": 117566,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370898/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -83253,7 +83267,7 @@
       "Mystery"
     ],
     "imdbRating": 7.4,
-    "imdbVotes": 114352,
+    "imdbVotes": 113336,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370820/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -83509,7 +83523,7 @@
       "Romance"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 115331,
+    "imdbVotes": 115906,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370797/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -83806,7 +83820,7 @@
       "Action"
     ],
     "imdbRating": 7.9,
-    "imdbVotes": 122190,
+    "imdbVotes": 120994,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370743/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -83948,7 +83962,7 @@
       "Comedy"
     ],
     "imdbRating": 7.7,
-    "imdbVotes": 117935,
+    "imdbVotes": 118328,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370850/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -84318,7 +84332,7 @@
       "Podcast"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 115259,
+    "imdbVotes": 115790,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370741/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -84516,7 +84530,7 @@
       "Romance"
     ],
     "imdbRating": 8.2,
-    "imdbVotes": 126771,
+    "imdbVotes": 125811,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370690/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -84758,7 +84772,7 @@
       "Mystery"
     ],
     "imdbRating": 7.3,
-    "imdbVotes": 111978,
+    "imdbVotes": 111906,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370841/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -85012,7 +85026,7 @@
       "Romance"
     ],
     "imdbRating": 7.5,
-    "imdbVotes": 116046,
+    "imdbVotes": 114892,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370613/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -85490,7 +85504,7 @@
       "History"
     ],
     "imdbRating": 8.3,
-    "imdbVotes": 127667,
+    "imdbVotes": 127920,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370677/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
@@ -85688,7 +85702,7 @@
       "Game Show"
     ],
     "imdbRating": 4.6,
-    "imdbVotes": 71649,
+    "imdbVotes": 70826,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/370666/Images/Primary?quality=90&api_key=731adf358dc1482ca23610b3511a83ad",
     "premium": false,
