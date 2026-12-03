@@ -8,7 +8,7 @@
       "Comedy"
     ],
     "imdbRating": 10.0,
-    "imdbVotes": 152971,
+    "imdbVotes": 152989,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/276568/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
     "premium": false,
@@ -411,12 +411,139 @@
     "category": "Bangla",
     "director": "N/A",
     "genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "imdbRating": 3.0,
+    "imdbVotes": 47460,
+    "language": "Hindi",
+    "posterUrl": "https://play.roarzone.net/emby/Items/482120/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
+    "premium": false,
+    "quality": "HD",
+    "releaseDate": "2025",
+    "resolution": "1080p",
+    "seasons": [
+      {
+        "episodes": [
+          {
+            "downStatus": "off",
+            "downUrl": "https://play.roarzone.net/emby/Videos/482124/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "duration": "26m",
+            "episode_title": "E1 ∙ Singha Pelo Kanya",
+            "headers": {
+              "Referer": "https://play.roarzone.info/",
+              "Origin": "",
+              "User-Agent": ""
+            },
+            "posterUrl": "https://play.roarzone.net/emby/Items/482124/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/482124/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "view": 0
+          },
+          {
+            "downStatus": "off",
+            "downUrl": "https://play.roarzone.net/emby/Videos/482126/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "duration": "22m",
+            "episode_title": "E2 ∙ Akaar O Sakaar",
+            "headers": {
+              "Referer": "https://play.roarzone.info/",
+              "Origin": "",
+              "User-Agent": ""
+            },
+            "posterUrl": "https://play.roarzone.net/emby/Items/482126/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/482126/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "view": 0
+          },
+          {
+            "downStatus": "off",
+            "downUrl": "https://play.roarzone.net/emby/Videos/482127/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "duration": "26m",
+            "episode_title": "E3 ∙ Etim Shishur Artonaad",
+            "headers": {
+              "Referer": "https://play.roarzone.info/",
+              "Origin": "",
+              "User-Agent": ""
+            },
+            "posterUrl": "https://play.roarzone.net/emby/Items/482127/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/482127/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "view": 0
+          },
+          {
+            "downStatus": "off",
+            "downUrl": "https://play.roarzone.net/emby/Videos/482125/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "duration": "26m",
+            "episode_title": "E4 ∙ Shishu Abbas",
+            "headers": {
+              "Referer": "https://play.roarzone.info/",
+              "Origin": "",
+              "User-Agent": ""
+            },
+            "posterUrl": "https://play.roarzone.net/emby/Items/482125/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/482125/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "view": 0
+          },
+          {
+            "downStatus": "off",
+            "downUrl": "https://play.roarzone.net/emby/Videos/482122/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "duration": "29m",
+            "episode_title": "E5 ∙ Ganjam",
+            "headers": {
+              "Referer": "https://play.roarzone.info/",
+              "Origin": "",
+              "User-Agent": ""
+            },
+            "posterUrl": "https://play.roarzone.net/emby/Items/482122/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/482122/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "view": 0
+          },
+          {
+            "downStatus": "off",
+            "downUrl": "https://play.roarzone.net/emby/Videos/482128/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "duration": "21m",
+            "episode_title": "E6 ∙ Biswasghatok",
+            "headers": {
+              "Referer": "https://play.roarzone.info/",
+              "Origin": "",
+              "User-Agent": ""
+            },
+            "posterUrl": "https://play.roarzone.net/emby/Items/482128/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/482128/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "view": 0
+          },
+          {
+            "downStatus": "off",
+            "downUrl": "https://play.roarzone.net/emby/Videos/482123/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "duration": "26m",
+            "episode_title": "E7 ∙ Notun Din",
+            "headers": {
+              "Referer": "https://play.roarzone.info/",
+              "Origin": "",
+              "User-Agent": ""
+            },
+            "posterUrl": "https://play.roarzone.net/emby/Items/482123/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/482123/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "view": 0
+          }
+        ],
+        "season_title": "season 1"
+      }
+    ],
+    "sliderStatus": "off",
+    "sliderUrl": "",
+    "status": "on",
+    "storyline": "A truck driver with seven secret wives in different towns pursues number eight, until his double lives collide. Abbas's carefree juggling of marriages crashes into chaos during his cross-country deliveries.",
+    "title": "Bohemian Ghora (2025)",
+    "triler": ""
+  },
+  {
+    "category": "Bangla",
+    "director": "N/A",
+    "genre": [
       "Suspense",
       "Thriller",
       "Mystery"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 119797,
+    "imdbVotes": 119589,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/476279/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
     "premium": false,
@@ -531,7 +658,7 @@
       "Mystery"
     ],
     "imdbRating": 5.0,
-    "imdbVotes": 76863,
+    "imdbVotes": 77342,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/476292/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
     "premium": false,
@@ -835,7 +962,7 @@
       "Documentary"
     ],
     "imdbRating": 5.3,
-    "imdbVotes": 82644,
+    "imdbVotes": 82304,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/470586/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
     "premium": false,
@@ -878,7 +1005,7 @@
       "Comedy"
     ],
     "imdbRating": 4.0,
-    "imdbVotes": 62502,
+    "imdbVotes": 62056,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/481352/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
     "premium": false,
@@ -990,7 +1117,7 @@
       "Comedy"
     ],
     "imdbRating": 5.5,
-    "imdbVotes": 85767,
+    "imdbVotes": 84866,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/467488/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
     "premium": false,
@@ -1102,7 +1229,7 @@
       "Thriller"
     ],
     "imdbRating": 8.2,
-    "imdbVotes": 126723,
+    "imdbVotes": 126273,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/476321/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
     "premium": false,
@@ -1256,7 +1383,7 @@
       "Mystery"
     ],
     "imdbRating": 7.2,
-    "imdbVotes": 111072,
+    "imdbVotes": 110309,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/477175/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
     "premium": false,
@@ -1383,7 +1510,7 @@
       "Thriller"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 123273,
+    "imdbVotes": 123096,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/474970/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
     "premium": false,
@@ -1628,7 +1755,7 @@
       "Mystery"
     ],
     "imdbRating": 6.0,
-    "imdbVotes": 93134,
+    "imdbVotes": 93145,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/477251/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
     "premium": false,
@@ -1741,7 +1868,7 @@
       "Mystery"
     ],
     "imdbRating": 2.0,
-    "imdbVotes": 31757,
+    "imdbVotes": 31980,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/476308/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
     "premium": false,
@@ -1909,7 +2036,7 @@
       "Drama"
     ],
     "imdbRating": 5.3,
-    "imdbVotes": 82594,
+    "imdbVotes": 82504,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/466625/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
     "premium": false,
@@ -2065,7 +2192,7 @@
       "Mystery"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 117555,
+    "imdbVotes": 116702,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/461907/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
     "premium": false,
@@ -2109,7 +2236,7 @@
       "Mystery"
     ],
     "imdbRating": 6.3,
-    "imdbVotes": 96998,
+    "imdbVotes": 97168,
     "language": "Hindi",
     "posterUrl": "https://play.roarzone.net/emby/Items/476795/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
     "premium": false,
