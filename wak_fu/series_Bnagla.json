@@ -8,9 +8,9 @@
       "Comedy"
     ],
     "imdbRating": 10.0,
-    "imdbVotes": 152989,
+    "imdbVotes": 153910,
     "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/276568/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
+    "posterUrl": "https://play.roarzone.net/emby/Items/276568/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "premium": false,
     "quality": "HD",
     "releaseDate": "2018",
@@ -20,7 +20,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/277669/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/277669/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "174m",
             "episode_title": "E1 ∙ Pilot, ২, ৩, ৪, ৫, ৬, ৭, ৮",
             "headers": {
@@ -28,13 +28,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/277669/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/277669/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/277669/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/277669/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/277673/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/277673/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "178m",
             "episode_title": "E9 ∙ Episode 9, Episode 10, Episode 11, Episode 12, Episode 13, Episode 14, Episode 15, Episode 16",
             "headers": {
@@ -42,13 +42,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/277673/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/277673/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/277673/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/277673/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/277668/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/277668/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "183m",
             "episode_title": "E17 ∙ Episode 17, Episode 18, Episode 19, Episode 20, Episode 21, Episode 22, Episode 23, Episode 24",
             "headers": {
@@ -56,13 +56,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/277668/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/277668/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/277668/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/277668/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/277670/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/277670/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "171m",
             "episode_title": "E25 ∙ Episode 25, Episode 26, Episode 27, Episode 28, Episode 29, Episode 30, Episode 31, Episode 32",
             "headers": {
@@ -70,13 +70,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/277670/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/277670/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/277670/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/277670/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/277667/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/277667/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "170m",
             "episode_title": "E33 ∙ Episode 33, Episode 34, Episode 35, Episode 36, Episode 37, Episode 38, Episode 39, Episode 40",
             "headers": {
@@ -84,13 +84,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/277667/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/277667/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/277667/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/277667/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/277150/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/277150/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "169m",
             "episode_title": "E41 ∙ Episode 41, Episode 42, Episode 43, Episode 44, Episode 45, Episode 46, Episode 47, Episode 33",
             "headers": {
@@ -98,13 +98,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/277150/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/277150/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/277150/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/277150/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/277153/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/277153/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "166m",
             "episode_title": "E49 ∙ Episode 49, Episode 50, Episode 51, Episode 52, Episode 53, Episode 54, Episode 55, Episode 56",
             "headers": {
@@ -112,13 +112,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/277153/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/277153/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/277153/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/277153/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/277151/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/277151/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "168m",
             "episode_title": "E57 ∙ Episode 57, Episode 58, Episode 59, Episode 60, Episode 61, Episode 62, Episode 63, Episode 64",
             "headers": {
@@ -126,13 +126,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/277151/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/277151/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/277151/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/277151/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/277152/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/277152/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "170m",
             "episode_title": "E65 ∙ Episode 65, Episode 66, Episode 67, Episode 68, Episode 69, Episode 70, Episode 71, Episode 72",
             "headers": {
@@ -140,13 +140,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/277152/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/277152/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/277152/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/277152/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/277666/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/277666/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "164m",
             "episode_title": "E73 ∙ Episode 73, Episode 74, Episode 75, Episode 76, Episode 77, Episode 78, Episode 79, Episode 80",
             "headers": {
@@ -154,13 +154,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/277666/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/277666/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/277666/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/277666/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/277445/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/277445/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "164m",
             "episode_title": "E81 ∙ Episode 81, Episode 82, Episode 83, Episode 84, Episode 85, Episode 86, Episode 87, Episode 88",
             "headers": {
@@ -168,13 +168,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/277445/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/277445/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/277445/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/277445/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/277149/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/277149/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "169m",
             "episode_title": "E89 ∙ Episode 89, Episode 90, Episode 91, Episode 92, Episode 93, Episode 94, Episode 95, Episode 96",
             "headers": {
@@ -182,13 +182,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/277149/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/277149/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/277149/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/277149/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/276859/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/276859/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "81m",
             "episode_title": "E97 ∙ Episode 97, Episode 98, Episode 99, Episode 100",
             "headers": {
@@ -196,13 +196,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/276859/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/276859/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/276859/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/276859/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/276596/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/276596/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "95m",
             "episode_title": "E101 ∙ Episode 101, Episode 102, Episode 103, Episode 104",
             "headers": {
@@ -210,13 +210,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/276596/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/276596/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/276596/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/276596/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/276599/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/276599/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "168m",
             "episode_title": "E105 ∙ Episode 105, Episode 106, Episode 107, Episode 108, Episode 109, Episode 110, Episode 111, Episode 112",
             "headers": {
@@ -224,13 +224,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/276599/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/276599/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/276599/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/276599/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/276598/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/276598/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "78m",
             "episode_title": "E113 ∙ Episode 113, Episode 114, Episode 115, Episode 116",
             "headers": {
@@ -238,13 +238,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/276598/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/276598/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/276598/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/276598/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/276597/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/276597/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "87m",
             "episode_title": "E117 ∙ Episode 117, Episode 118, Episode 119, Episode 120",
             "headers": {
@@ -252,13 +252,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/276597/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/276597/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/276597/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/276597/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/465119/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/465119/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "22m",
             "episode_title": "E121 ∙ Bachelor Point -E121 AAC h264",
             "headers": {
@@ -266,13 +266,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/465119/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/465119/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/465119/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/465119/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/465121/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/465121/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "20m",
             "episode_title": "E122 ∙ Bachelor Point -E122 AAC h264",
             "headers": {
@@ -280,13 +280,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/465121/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/465121/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/465121/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/465121/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/465120/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/465120/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "21m",
             "episode_title": "E123 ∙ Bachelor Point -E123 AAC h264",
             "headers": {
@@ -294,13 +294,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/465120/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/465120/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/465120/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/465120/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/465123/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/465123/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "20m",
             "episode_title": "E124 ∙ Bachelor Point -E124 AAC h264",
             "headers": {
@@ -308,13 +308,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/465123/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/465123/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/465123/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/465123/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/465129/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/465129/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "23m",
             "episode_title": "E125 ∙ Bachelor Point -E125 AAC h264",
             "headers": {
@@ -322,13 +322,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/465129/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/465129/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/465129/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/465129/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/465128/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/465128/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "22m",
             "episode_title": "E126 ∙ Bachelor Point -E126 AAC h264",
             "headers": {
@@ -336,13 +336,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/465128/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/465128/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/465128/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/465128/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/465131/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/465131/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "21m",
             "episode_title": "E127 ∙ Bachelor Point -E127 AAC h264",
             "headers": {
@@ -350,13 +350,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/465131/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/465131/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/465131/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/465131/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/465130/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/465130/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "22m",
             "episode_title": "E128 ∙ Bachelor Point -E128 AAC h264",
             "headers": {
@@ -364,13 +364,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/465130/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/465130/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/465130/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/465130/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/473122/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/473122/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "120m",
             "episode_title": "E129 ∙ Bachelor Point E129-134",
             "headers": {
@@ -378,13 +378,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/473122/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/473122/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/473122/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/473122/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/480910/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/480910/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "130m",
             "episode_title": "E135 ∙ Bachelor Point E135-140 AAC",
             "headers": {
@@ -392,8 +392,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/480910/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/480910/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/480910/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/480910/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -415,9 +415,9 @@
       "Comedy"
     ],
     "imdbRating": 3.0,
-    "imdbVotes": 47460,
+    "imdbVotes": 46834,
     "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/482120/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
+    "posterUrl": "https://play.roarzone.net/emby/Items/482120/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "premium": false,
     "quality": "HD",
     "releaseDate": "2025",
@@ -427,7 +427,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/482124/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/482124/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "26m",
             "episode_title": "E1 ∙ Singha Pelo Kanya",
             "headers": {
@@ -435,13 +435,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/482124/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/482124/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/482124/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/482124/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/482126/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/482126/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "22m",
             "episode_title": "E2 ∙ Akaar O Sakaar",
             "headers": {
@@ -449,13 +449,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/482126/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/482126/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/482126/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/482126/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/482127/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/482127/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "26m",
             "episode_title": "E3 ∙ Etim Shishur Artonaad",
             "headers": {
@@ -463,13 +463,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/482127/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/482127/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/482127/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/482127/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/482125/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/482125/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "26m",
             "episode_title": "E4 ∙ Shishu Abbas",
             "headers": {
@@ -477,13 +477,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/482125/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/482125/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/482125/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/482125/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/482122/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/482122/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "29m",
             "episode_title": "E5 ∙ Ganjam",
             "headers": {
@@ -491,13 +491,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/482122/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/482122/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/482122/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/482122/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/482128/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/482128/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "21m",
             "episode_title": "E6 ∙ Biswasghatok",
             "headers": {
@@ -505,13 +505,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/482128/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/482128/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/482128/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/482128/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/482123/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/482123/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "26m",
             "episode_title": "E7 ∙ Notun Din",
             "headers": {
@@ -519,8 +519,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/482123/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/482123/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/482123/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/482123/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -543,9 +543,9 @@
       "Mystery"
     ],
     "imdbRating": 7.8,
-    "imdbVotes": 119589,
+    "imdbVotes": 120147,
     "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/476279/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
+    "posterUrl": "https://play.roarzone.net/emby/Items/476279/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "premium": false,
     "quality": "HD",
     "releaseDate": "2020",
@@ -555,7 +555,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476285/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476285/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "26m",
             "episode_title": "E1 ∙ Chhinnomostar Obhishap | E1",
             "headers": {
@@ -563,13 +563,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476285/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476285/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476285/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476285/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476282/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476282/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "29m",
             "episode_title": "E2 ∙ Chhinnomostar Obhishap | E2",
             "headers": {
@@ -577,13 +577,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476282/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476282/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476282/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476282/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476283/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476283/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "25m",
             "episode_title": "E3 ∙ Chhinnomostar Obhishap | E3",
             "headers": {
@@ -591,13 +591,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476283/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476283/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476283/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476283/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476286/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476286/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "23m",
             "episode_title": "E4 ∙ Chhinnomostar Obhishap | E4",
             "headers": {
@@ -605,13 +605,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476286/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476286/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476286/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476286/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476284/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476284/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "24m",
             "episode_title": "E5 ∙ Chhinnomostar Obhishap | E5",
             "headers": {
@@ -619,13 +619,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476284/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476284/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476284/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476284/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476281/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476281/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "23m",
             "episode_title": "E6 ∙ Chhinnomostar Obhishap | E6",
             "headers": {
@@ -633,8 +633,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476281/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476281/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476281/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476281/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -658,9 +658,9 @@
       "Mystery"
     ],
     "imdbRating": 5.0,
-    "imdbVotes": 77342,
+    "imdbVotes": 76818,
     "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/476292/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
+    "posterUrl": "https://play.roarzone.net/emby/Items/476292/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "premium": false,
     "quality": "HD",
     "releaseDate": "2022",
@@ -670,7 +670,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476580/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476580/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "24m",
             "episode_title": "E1 ∙ Dhundhumar Darjeeling",
             "headers": {
@@ -678,13 +678,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476580/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476580/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476580/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476580/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476581/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476581/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "25m",
             "episode_title": "E2 ∙ Birupakkho Brittanto",
             "headers": {
@@ -692,13 +692,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476581/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476581/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476581/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476581/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476582/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476582/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "19m",
             "episode_title": "E3 ∙ Shooting-ey Shihoron",
             "headers": {
@@ -706,13 +706,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476582/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476582/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476582/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476582/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476584/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476584/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "27m",
             "episode_title": "E4 ∙ Taalmaatal Tawdonto",
             "headers": {
@@ -720,13 +720,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476584/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476584/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476584/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476584/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476579/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476579/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "19m",
             "episode_title": "E5 ∙ Himalaye Hotyakando",
             "headers": {
@@ -734,13 +734,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476579/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476579/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476579/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476579/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476583/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476583/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "33m",
             "episode_title": "E6 ∙ Jawmjawmat Jawbonika",
             "headers": {
@@ -748,8 +748,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476583/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476583/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476583/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476583/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -759,7 +759,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476306/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476306/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "26m",
             "episode_title": "E1 ∙ Ebaar Kando Kashmir-a",
             "headers": {
@@ -767,13 +767,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476306/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476306/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476306/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476306/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476307/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476307/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "27m",
             "episode_title": "E2 ∙ Holiday-te Gondogol",
             "headers": {
@@ -781,13 +781,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476307/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476307/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476307/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476307/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476302/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476302/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "27m",
             "episode_title": "E3 ∙ Planchette-a Kelenkari",
             "headers": {
@@ -795,13 +795,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476302/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476302/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476302/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476302/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476305/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476305/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "20m",
             "episode_title": "E4 ∙ Pahalgam-a Khunkharapi",
             "headers": {
@@ -809,13 +809,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476305/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476305/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476305/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476305/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476303/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476303/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "19m",
             "episode_title": "E5 ∙ Onushawndhan Jawmjawmat",
             "headers": {
@@ -823,13 +823,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476303/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476303/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476303/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476303/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476304/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476304/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "28m",
             "episode_title": "E6 ∙ Bhuswargo Bhoyonkawr",
             "headers": {
@@ -837,8 +837,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476304/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476304/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476304/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476304/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -848,7 +848,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476299/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476299/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "24m",
             "episode_title": "E1 ∙ Jekhane Bagh-er Bhoy",
             "headers": {
@@ -856,13 +856,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476299/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476299/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476299/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476299/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476294/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476294/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "23m",
             "episode_title": "E2 ∙ Shikari Singha Roy",
             "headers": {
@@ -870,13 +870,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476294/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476294/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476294/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476294/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476298/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476298/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "18m",
             "episode_title": "E3 ∙ Shanketer Sondhane",
             "headers": {
@@ -884,13 +884,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476298/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476298/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476298/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476298/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476300/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476300/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "21m",
             "episode_title": "E4 ∙ Kalbunite Kelenkari",
             "headers": {
@@ -898,13 +898,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476300/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476300/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476300/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476300/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476295/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476295/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "25m",
             "episode_title": "E5 ∙ Hotyar Hatiyar",
             "headers": {
@@ -912,13 +912,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476295/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476295/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476295/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476295/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476296/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476296/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "27m",
             "episode_title": "E6 ∙ Joto Kando Jongole",
             "headers": {
@@ -926,13 +926,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476296/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476296/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476296/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476296/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476297/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476297/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "28m",
             "episode_title": "E7 ∙ Aranye Ashani",
             "headers": {
@@ -940,8 +940,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476297/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476297/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476297/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476297/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -962,9 +962,9 @@
       "Documentary"
     ],
     "imdbRating": 5.3,
-    "imdbVotes": 82304,
+    "imdbVotes": 81861,
     "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/470586/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
+    "posterUrl": "https://play.roarzone.net/emby/Items/470586/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "premium": false,
     "quality": "HD",
     "releaseDate": "2023",
@@ -974,7 +974,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/470589/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/470589/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "191m",
             "episode_title": "E1 ∙ The Silence Binge Bangla AAC h264",
             "headers": {
@@ -982,8 +982,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/470589/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/470589/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/470589/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/470589/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -1005,9 +1005,9 @@
       "Comedy"
     ],
     "imdbRating": 4.0,
-    "imdbVotes": 62056,
+    "imdbVotes": 61903,
     "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/481352/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
+    "posterUrl": "https://play.roarzone.net/emby/Items/481352/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "premium": false,
     "quality": "HD",
     "releaseDate": "2022",
@@ -1017,7 +1017,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/481354/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/481354/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "21m",
             "episode_title": "E1 ∙ Khichidi",
             "headers": {
@@ -1025,13 +1025,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/481354/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/481354/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/481354/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/481354/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/481357/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/481357/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "23m",
             "episode_title": "E2 ∙ Case Jaundice",
             "headers": {
@@ -1039,13 +1039,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/481357/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/481357/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/481357/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/481357/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/481358/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/481358/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "25m",
             "episode_title": "E3 ∙ Kurmur Kurmur Dhoom Dharakka",
             "headers": {
@@ -1053,13 +1053,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/481358/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/481358/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/481358/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/481358/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/481356/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/481356/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "24m",
             "episode_title": "E4 ∙ Cloud 9 Kitchen",
             "headers": {
@@ -1067,13 +1067,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/481356/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/481356/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/481356/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/481356/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/481359/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/481359/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "22m",
             "episode_title": "E5 ∙ Trap",
             "headers": {
@@ -1081,13 +1081,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/481359/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/481359/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/481359/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/481359/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/481355/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/481355/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "30m",
             "episode_title": "E6 ∙ Lost and found",
             "headers": {
@@ -1095,8 +1095,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/481355/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/481355/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/481355/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/481355/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -1117,9 +1117,9 @@
       "Comedy"
     ],
     "imdbRating": 5.5,
-    "imdbVotes": 84866,
+    "imdbVotes": 85529,
     "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/467488/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
+    "posterUrl": "https://play.roarzone.net/emby/Items/467488/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "premium": false,
     "quality": "HD",
     "releaseDate": "2023",
@@ -1129,7 +1129,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/467490/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/467490/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "24m",
             "episode_title": "E1 ∙ INTERNSHEEP EPISODE 01",
             "headers": {
@@ -1137,13 +1137,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/467490/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/467490/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/467490/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/467490/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/467491/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/467491/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "21m",
             "episode_title": "E2 ∙ INTERNSHEEP EPISODE 02",
             "headers": {
@@ -1151,13 +1151,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/467491/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/467491/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/467491/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/467491/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/467492/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/467492/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "18m",
             "episode_title": "E3 ∙ INTERNSHEEP EPISODE 03",
             "headers": {
@@ -1165,13 +1165,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/467492/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/467492/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/467492/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/467492/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/467494/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/467494/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "29m",
             "episode_title": "E4 ∙ INTERNSHEEP EPISODE 04",
             "headers": {
@@ -1179,13 +1179,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/467494/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/467494/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/467494/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/467494/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/467495/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/467495/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "32m",
             "episode_title": "E5 ∙ INTERNSHEEP EPISODE 05",
             "headers": {
@@ -1193,13 +1193,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/467495/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/467495/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/467495/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/467495/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/467493/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/467493/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "21m",
             "episode_title": "E6 ∙ INTERNSHEEP EPISODE 06",
             "headers": {
@@ -1207,8 +1207,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/467493/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/467493/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/467493/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/467493/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -1229,9 +1229,9 @@
       "Thriller"
     ],
     "imdbRating": 8.2,
-    "imdbVotes": 126273,
+    "imdbVotes": 125721,
     "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/476321/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
+    "posterUrl": "https://play.roarzone.net/emby/Items/476321/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "premium": false,
     "quality": "HD",
     "releaseDate": "2022",
@@ -1241,7 +1241,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476324/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476324/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "39m",
             "episode_title": "E1 ∙ Story Mode",
             "headers": {
@@ -1249,13 +1249,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476324/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476324/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476324/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476324/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476330/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476330/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "38m",
             "episode_title": "E2 ∙ Checkpoint",
             "headers": {
@@ -1263,13 +1263,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476330/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476330/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476330/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476330/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476325/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476325/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "22m",
             "episode_title": "E3 ∙ The Glitch",
             "headers": {
@@ -1277,13 +1277,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476325/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476325/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476325/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476325/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476331/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476331/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "20m",
             "episode_title": "E4 ∙ Non-player Character",
             "headers": {
@@ -1291,13 +1291,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476331/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476331/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476331/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476331/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476326/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476326/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "26m",
             "episode_title": "E5 ∙ Multiplayer Mode",
             "headers": {
@@ -1305,13 +1305,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476326/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476326/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476326/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476326/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476329/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476329/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "26m",
             "episode_title": "E6 ∙ RPG",
             "headers": {
@@ -1319,13 +1319,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476329/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476329/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476329/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476329/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476328/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476328/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "29m",
             "episode_title": "E7 ∙ Arcade Mode",
             "headers": {
@@ -1333,13 +1333,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476328/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476328/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476328/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476328/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476323/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476323/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "20m",
             "episode_title": "E8 ∙ Boss Level",
             "headers": {
@@ -1347,13 +1347,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476323/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476323/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476323/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476323/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476327/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476327/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "38m",
             "episode_title": "E9 ∙ Walkthrough",
             "headers": {
@@ -1361,8 +1361,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476327/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476327/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476327/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476327/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -1383,9 +1383,9 @@
       "Mystery"
     ],
     "imdbRating": 7.2,
-    "imdbVotes": 110309,
+    "imdbVotes": 110197,
     "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/477175/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
+    "posterUrl": "https://play.roarzone.net/emby/Items/477175/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "premium": false,
     "quality": "HD",
     "releaseDate": "2022",
@@ -1395,7 +1395,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477177/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477177/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "23m",
             "episode_title": "E1 ∙ Resurrection",
             "headers": {
@@ -1403,13 +1403,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477177/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477177/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477177/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477177/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477183/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477183/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "21m",
             "episode_title": "E2 ∙ Black Sheep",
             "headers": {
@@ -1417,13 +1417,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477183/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477183/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477183/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477183/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477178/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477178/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "27m",
             "episode_title": "E3 ∙ Life and Death",
             "headers": {
@@ -1431,13 +1431,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477178/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477178/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477178/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477178/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477180/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477180/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "31m",
             "episode_title": "E4 ∙ History and Mystery",
             "headers": {
@@ -1445,13 +1445,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477180/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477180/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477180/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477180/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477182/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477182/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "28m",
             "episode_title": "E5 ∙ Light and Shadow",
             "headers": {
@@ -1459,13 +1459,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477182/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477182/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477182/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477182/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477179/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477179/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "25m",
             "episode_title": "E6 ∙ Spirit and Ghosts",
             "headers": {
@@ -1473,13 +1473,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477179/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477179/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477179/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477179/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477181/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477181/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "33m",
             "episode_title": "E7 ∙ Lost Sheep",
             "headers": {
@@ -1487,8 +1487,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477181/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477181/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477181/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477181/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -1510,9 +1510,9 @@
       "Thriller"
     ],
     "imdbRating": 8.0,
-    "imdbVotes": 123096,
+    "imdbVotes": 123191,
     "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/474970/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
+    "posterUrl": "https://play.roarzone.net/emby/Items/474970/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "premium": false,
     "quality": "HD",
     "releaseDate": "2024",
@@ -1522,7 +1522,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477782/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477782/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "20m",
             "episode_title": "E1 ∙ Abahon",
             "headers": {
@@ -1530,13 +1530,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477782/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477782/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477782/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477782/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477781/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477781/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "21m",
             "episode_title": "E2 ∙ Smriti Bismriti",
             "headers": {
@@ -1544,13 +1544,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477781/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477781/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477781/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477781/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477780/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477780/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "18m",
             "episode_title": "E3 ∙ Obhishaap",
             "headers": {
@@ -1558,13 +1558,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477780/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477780/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477780/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477780/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477778/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477778/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "20m",
             "episode_title": "E4 ∙ Adot Kotha",
             "headers": {
@@ -1572,13 +1572,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477778/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477778/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477778/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477778/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477777/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477777/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "20m",
             "episode_title": "E5 ∙ Shomuho Bipod",
             "headers": {
@@ -1586,13 +1586,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477777/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477777/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477777/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477777/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477779/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477779/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "20m",
             "episode_title": "E6 ∙ Shommukh Shomor",
             "headers": {
@@ -1600,8 +1600,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477779/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477779/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477779/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477779/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -1611,7 +1611,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/474977/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/474977/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "24m",
             "episode_title": "E1 ∙ Mritodeho Haantchey",
             "headers": {
@@ -1619,13 +1619,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/474977/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/474977/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/474977/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/474977/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/474974/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/474974/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "20m",
             "episode_title": "E2 ∙ Ektu Rokto De Maa",
             "headers": {
@@ -1633,13 +1633,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/474974/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/474974/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/474974/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/474974/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/474972/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/474972/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "19m",
             "episode_title": "E3 ∙ Bhrom",
             "headers": {
@@ -1647,13 +1647,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/474972/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/474972/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/474972/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/474972/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/474975/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/474975/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "24m",
             "episode_title": "E4 ∙ Chinmoyee",
             "headers": {
@@ -1661,13 +1661,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/474975/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/474975/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/474975/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/474975/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/474976/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/474976/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "29m",
             "episode_title": "E5 ∙ Noibeddyo",
             "headers": {
@@ -1675,13 +1675,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/474976/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/474976/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/474976/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/474976/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/474973/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/474973/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "23m",
             "episode_title": "E6 ∙ Asun Gurudeb",
             "headers": {
@@ -1689,8 +1689,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/474973/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/474973/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/474973/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/474973/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -1713,7 +1713,7 @@
     "imdbRating": 0.0,
     "imdbVotes": 0,
     "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/277671/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
+    "posterUrl": "https://play.roarzone.net/emby/Items/277671/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "premium": false,
     "quality": "HD",
     "releaseDate": "2026",
@@ -1723,7 +1723,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/278345/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/278345/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "418m",
             "episode_title": "E1 ∙ The Revolutionaries - Dual Audio [ ORG-Hindi] Amazon WEB-Rip",
             "headers": {
@@ -1731,8 +1731,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/278345/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/278345/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/278345/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/278345/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -1755,9 +1755,9 @@
       "Mystery"
     ],
     "imdbRating": 6.0,
-    "imdbVotes": 93145,
+    "imdbVotes": 92639,
     "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/477251/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
+    "posterUrl": "https://play.roarzone.net/emby/Items/477251/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "premium": false,
     "quality": "HD",
     "releaseDate": "2024",
@@ -1767,7 +1767,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477254/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477254/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "30m",
             "episode_title": "E1 ∙ Divine",
             "headers": {
@@ -1775,13 +1775,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477254/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477254/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477254/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477254/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477257/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477257/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "21m",
             "episode_title": "E2 ∙ Master",
             "headers": {
@@ -1789,13 +1789,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477257/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477257/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477257/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477257/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477256/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477256/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "26m",
             "episode_title": "E3 ∙ Wish",
             "headers": {
@@ -1803,13 +1803,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477256/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477256/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477256/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477256/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477253/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477253/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "24m",
             "episode_title": "E4 ∙ Love",
             "headers": {
@@ -1817,13 +1817,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477253/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477253/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477253/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477253/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477255/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477255/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "29m",
             "episode_title": "E5 ∙ Vessel",
             "headers": {
@@ -1831,13 +1831,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477255/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477255/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477255/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477255/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/477258/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/477258/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "36m",
             "episode_title": "E6 ∙ Truth",
             "headers": {
@@ -1845,8 +1845,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/477258/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/477258/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/477258/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/477258/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -1868,9 +1868,9 @@
       "Mystery"
     ],
     "imdbRating": 2.0,
-    "imdbVotes": 31980,
+    "imdbVotes": 31847,
     "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/476308/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
+    "posterUrl": "https://play.roarzone.net/emby/Items/476308/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "premium": false,
     "quality": "HD",
     "releaseDate": "2023",
@@ -1880,7 +1880,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476317/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476317/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "31m",
             "episode_title": "E1 ∙ Catch-22",
             "headers": {
@@ -1888,13 +1888,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476317/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476317/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476317/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476317/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476314/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476314/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "26m",
             "episode_title": "E2 ∙ One in a Million Chance",
             "headers": {
@@ -1902,13 +1902,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476314/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476314/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476314/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476314/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476316/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476316/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "20m",
             "episode_title": "E3 ∙ Secret Intestine",
             "headers": {
@@ -1916,13 +1916,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476316/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476316/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476316/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476316/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476318/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476318/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "29m",
             "episode_title": "E4 ∙ Nishikanto's Nightmare",
             "headers": {
@@ -1930,13 +1930,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476318/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476318/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476318/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476318/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476319/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476319/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "38m",
             "episode_title": "E5 ∙ Sick Monster",
             "headers": {
@@ -1944,13 +1944,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476319/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476319/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476319/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476319/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476310/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476310/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "30m",
             "episode_title": "E6 ∙ Planchette",
             "headers": {
@@ -1958,13 +1958,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476310/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476310/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476310/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476310/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476313/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476313/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "30m",
             "episode_title": "E7 ∙ Altered Truth",
             "headers": {
@@ -1972,13 +1972,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476313/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476313/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476313/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476313/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476311/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476311/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "22m",
             "episode_title": "E8 ∙ The Chase Begins",
             "headers": {
@@ -1986,13 +1986,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476311/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476311/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476311/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476311/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476315/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476315/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "20m",
             "episode_title": "E9 ∙ The Trap",
             "headers": {
@@ -2000,13 +2000,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476315/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476315/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476315/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476315/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476312/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476312/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "38m",
             "episode_title": "E10 ∙ Uproar in Gangtok",
             "headers": {
@@ -2014,8 +2014,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476312/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476312/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476312/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476312/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -2036,9 +2036,9 @@
       "Drama"
     ],
     "imdbRating": 5.3,
-    "imdbVotes": 82504,
+    "imdbVotes": 82461,
     "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/466625/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
+    "posterUrl": "https://play.roarzone.net/emby/Items/466625/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "premium": false,
     "quality": "HD",
     "releaseDate": "2022",
@@ -2048,7 +2048,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/466627/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/466627/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "27m",
             "episode_title": "E1 ∙ Nostalgia",
             "headers": {
@@ -2056,13 +2056,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/466627/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/466627/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/466627/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/466627/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/466632/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/466632/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "24m",
             "episode_title": "E2 ∙ Hallucination",
             "headers": {
@@ -2070,13 +2070,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/466632/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/466632/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/466632/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/466632/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/466633/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/466633/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "20m",
             "episode_title": "E3 ∙ Reunion",
             "headers": {
@@ -2084,13 +2084,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/466633/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/466633/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/466633/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/466633/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/466630/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/466630/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "20m",
             "episode_title": "E4 ∙ Passion",
             "headers": {
@@ -2098,13 +2098,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/466630/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/466630/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/466630/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/466630/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/466635/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/466635/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "24m",
             "episode_title": "E5 ∙ Deceit",
             "headers": {
@@ -2112,13 +2112,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/466635/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/466635/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/466635/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/466635/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/466634/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/466634/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "19m",
             "episode_title": "E6 ∙ Compassion",
             "headers": {
@@ -2126,13 +2126,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/466634/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/466634/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/466634/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/466634/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/466631/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/466631/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "18m",
             "episode_title": "E7 ∙ Disappearance",
             "headers": {
@@ -2140,13 +2140,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/466631/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/466631/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/466631/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/466631/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/466628/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/466628/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "23m",
             "episode_title": "E8 ∙ Confusion",
             "headers": {
@@ -2154,13 +2154,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/466628/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/466628/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/466628/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/466628/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/466629/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/466629/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "17m",
             "episode_title": "E9 ∙ Incomplete",
             "headers": {
@@ -2168,8 +2168,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/466629/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/466629/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/466629/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/466629/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -2192,9 +2192,9 @@
       "Mystery"
     ],
     "imdbRating": 7.6,
-    "imdbVotes": 116702,
+    "imdbVotes": 117175,
     "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/461907/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
+    "posterUrl": "https://play.roarzone.net/emby/Items/461907/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "premium": false,
     "quality": "HD",
     "releaseDate": "2012",
@@ -2204,7 +2204,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/462008/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/462008/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "244m",
             "episode_title": "E1 ∙ Syndicate (2022) Chorki Web Series",
             "headers": {
@@ -2212,8 +2212,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/462008/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/462008/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/462008/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/462008/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
@@ -2236,9 +2236,9 @@
       "Mystery"
     ],
     "imdbRating": 6.3,
-    "imdbVotes": 97168,
+    "imdbVotes": 97909,
     "language": "Hindi",
-    "posterUrl": "https://play.roarzone.net/emby/Items/476795/Images/Primary?quality=90&api_key=3f91572b513d42e48677f5b84be0ae9a",
+    "posterUrl": "https://play.roarzone.net/emby/Items/476795/Images/Primary?quality=90&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
     "premium": false,
     "quality": "HD",
     "releaseDate": "2020",
@@ -2248,7 +2248,7 @@
         "episodes": [
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476799/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476799/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "24m",
             "episode_title": "E1 ∙ Rashatal",
             "headers": {
@@ -2256,13 +2256,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476799/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476799/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476799/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476799/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476802/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476802/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "23m",
             "episode_title": "E2 ∙ Radbadal",
             "headers": {
@@ -2270,13 +2270,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476802/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476802/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476802/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476802/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476803/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476803/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "23m",
             "episode_title": "E3 ∙ Ranakhetra",
             "headers": {
@@ -2284,13 +2284,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476803/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476803/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476803/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476803/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476800/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476800/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "22m",
             "episode_title": "E4 ∙ Gandham",
             "headers": {
@@ -2298,13 +2298,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476800/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476800/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476800/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476800/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476804/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476804/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "28m",
             "episode_title": "E5 ∙ Barafkal",
             "headers": {
@@ -2312,13 +2312,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476804/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476804/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476804/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476804/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476797/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476797/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "20m",
             "episode_title": "E6 ∙ Barkhelap",
             "headers": {
@@ -2326,13 +2326,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476797/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476797/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476797/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476797/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476801/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476801/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "22m",
             "episode_title": "E7 ∙ Prayeshchitto",
             "headers": {
@@ -2340,13 +2340,13 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476801/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476801/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476801/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476801/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           },
           {
             "downStatus": "off",
-            "downUrl": "https://play.roarzone.net/emby/Videos/476798/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "downUrl": "https://play.roarzone.net/emby/Videos/476798/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "duration": "27m",
             "episode_title": "E8 ∙ Pulsirat",
             "headers": {
@@ -2354,8 +2354,8 @@
               "Origin": "",
               "User-Agent": ""
             },
-            "posterUrl": "https://play.roarzone.net/emby/Items/476798/Images/Primary?api_key=3f91572b513d42e48677f5b84be0ae9a",
-            "streamUrl": "https://play.roarzone.net/emby/Videos/476798/stream?static=true&api_key=3f91572b513d42e48677f5b84be0ae9a",
+            "posterUrl": "https://play.roarzone.net/emby/Items/476798/Images/Primary?api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
+            "streamUrl": "https://play.roarzone.net/emby/Videos/476798/stream?static=true&api_key=9d9cabd3ec0045c5b5a856ce2ea35b02",
             "view": 0
           }
         ],
